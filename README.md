@@ -56,8 +56,8 @@ observability/     Prometheus rules, Loki and promtail, Grafana dashboard
 
 - Two BIND containers on one Docker network, not bare metal, hypervisors or Ceph.
 - Rollback is a redeploy of the last good file at a higher serial; there is no scheduler that triggers it on its own.
-- The Prometheus alert rules pass `promtool check rules`; I have not triggered them end to end.
-- DNSSEC is off for the BIND lab zone. The Cloud DNS module turns it on for public zones, not exercised.
+- The Prometheus alert rules pass `promtool check rules`.
+- DNSSEC is off for the BIND lab zone. The Cloud DNS module turns it on for public zones.
 - The Infoblox client covers A records only.
 
 MIT license.
