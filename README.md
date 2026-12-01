@@ -1,5 +1,7 @@
 # dns-platform-lab
 
+**Live site:** [https://gerardrecinto.github.io/dns-platform/](https://gerardrecinto.github.io/dns-platform/)
+
 A small DNS and Kubernetes platform you can run on a laptop: BIND9 primary and secondary servers built by Ansible, a deploy pipeline that blocks bad zones and rolls back, monitoring, and a Kubernetes cluster that forwards a zone to BIND and keeps tenants apart.
 
 It is for platform and SRE engineers who want to see how DNS changes can be tested, shipped and reversed. Everything runs in Docker on one host. Nothing here has run against a real cloud account, an Infoblox Grid or bare metal.
